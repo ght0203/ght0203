@@ -8,7 +8,7 @@ DevOps Engineer at a Philippine-based logistics company, specializing in enterpr
 | :--- | :--- |
 | **Backend & Mobile** | ⚙️ C#, .NET (10/11), ASP.NET Core, Android (Java), WebSockets, Microservices |
 | **Databases & Data** | 🗄️ Oracle PL/SQL, PostgreSQL, Apache Trino, Power BI (`PL-300`) |
-| **Infra** | 🔐 Keycloak (OIDC), Apache Ranger, Docker, Debian Linux, Zabbix |
+| **Infra** | 🔐 Keycloak (OIDC), Apache Ranger (Data Security), Docker, Debian Linux, Zabbix |
 | **Testing & Tooling** | 🧪 xUnit, JUnit 5, Mockito, Postman, Git, GitHub, Subversion (SVN) |
 
 ## 🎯 Focus
