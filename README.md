@@ -1,6 +1,6 @@
 # Emmanuel J.
 
-DevOps Engineer from the Philippines specializing in enterprise backends, WMS integrations, and data virtualization platforms. Currently expanding into **Java**, **Spring Boot**, and **native Android**.
+DevOps Engineer at a Philippine-based logistics company, specializing in enterprise backends, WMS integrations, and data virtualization platforms. Currently expanding into **Java**, **Spring Boot**, and **native Android**.
 
 ## 🛠️ Stack
 
