@@ -8,7 +8,7 @@ DevOps Engineer at a Philippine-based software company, specializing in enterpri
 | :--- | :--- |
 | **Backend & Mobile** | ⚙️ C#, .NET (Legacy/10/11), ASP.NET Core, Android (Java), WebSockets, Microservices |
 | **Databases & Data** | 🗄️ Oracle PL/SQL, PostgreSQL, Trino, Power BI |
-| **Infra** | 🔐 Keycloak (OIDC), Apache Ranger (Data Security), Docker, Zabbix |
+| **Infra** | 🔐 Keycloak (OIDC), Apache Ranger (Data Security), Docker, Nginx, Zabbix |
 | **Operating Systems** | 🖥️ Debian Linux, Red Hat Enterprise Linux, Windows Server (HCI) |
 | **Testing & Tooling** | 🧪 xUnit, JUnit 5, Mockito, Postman, Git, GitHub, SVN |
 
