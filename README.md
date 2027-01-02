@@ -10,7 +10,7 @@ DevOps Engineer at a Philippine-based software company, specializing in enterpri
 | **Databases & Data** | 🗄️ Oracle PL/SQL, PostgreSQL, Trino, Power BI |
 | **Infra** | 🔐 Keycloak (OIDC), Apache Ranger (Data Security), Docker, Zabbix |
 | **Operating Systems** | 🖥️ Debian Linux, Red Hat Enterprise Linux, Windows Server (HCI) |
-| **Testing & Tooling** | 🧪 xUnit, JUnit 5, Mockito, Postman, Git, GitHub, Subversion (SVN) |
+| **Testing & Tooling** | 🧪 xUnit, JUnit 5, Mockito, Postman, Git, GitHub, SVN |
 
 ## 🎯 Focus
 - **C# / ASP.NET Core:** Minimal APIs, MVC query/virtualization portals, and `.NET` CLI context tooling.
